@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://localhost:5000/api', // Adjust if backend is hosted elsewhere
+  baseURL: 'https://student-login-and-registration.vercel.app/api', // Live backend URL
 });
 
 // Add a request interceptor
